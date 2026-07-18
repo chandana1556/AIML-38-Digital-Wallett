@@ -1,0 +1,39 @@
+.whychoose{
+    padding:80px 10%;
+    background:#eef5ff;
+    text-align:center;
+}
+
+.whychoose h2{
+    font-size:40px;
+    color:#2563eb;
+    margin-bottom:50px;
+}
+
+.choose-container{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:30px;
+}
+
+.choose-card{
+    background:white;
+    padding:30px;
+    border-radius:15px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+    transition:.3s;
+}
+
+.choose-card:hover{
+    transform:translateY(-8px);
+}
+
+.choose-card h3{
+    margin-bottom:15px;
+    color:#2563eb;
+}
+
+.choose-card p{
+    color:#555;
+    line-height:1.7;
+}

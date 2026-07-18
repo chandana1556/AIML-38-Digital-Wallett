@@ -1,0 +1,103 @@
+.transaction-container-inner {
+  padding: 10px 0;
+}
+
+.transaction-header-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.transaction-header-row h2 {
+  color: #1e3a8a;
+  margin: 0;
+  font-size: 20px;
+}
+
+.search-box-small {
+  width: 250px;
+  padding: 8px 12px;
+  border-radius: 8px;
+  border: 1px solid #e2e8f0;
+  font-size: 14px;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+.search-box-small:focus {
+  border-color: #3b82f6;
+}
+
+.transaction-card-inner {
+  background: white;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th {
+  text-align: left;
+  background: #f8fafc;
+  padding: 12px 16px;
+  color: #64748b;
+  font-weight: 600;
+  font-size: 14px;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+td {
+  padding: 16px;
+  border-bottom: 1px solid #f1f5f9;
+  font-size: 14px;
+  color: #334155;
+  vertical-align: middle;
+}
+
+.success {
+  color: #10b981 !important;
+  font-weight: 600;
+}
+
+.failed {
+  color: #ef4444 !important;
+  font-weight: 600;
+}
+
+.category-badge {
+  background: #f1f5f9;
+  color: #475569;
+  padding: 4px 8px;
+  border-radius: 6px;
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.status-badge {
+  padding: 4px 8px;
+  border-radius: 6px;
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+.status-badge.success {
+  background: #ecfdf5;
+  color: #047857 !important;
+}
+
+.status-badge.failed {
+  background: #fef2f2;
+  color: #b91c1c !important;
+}
+
+.no-transactions {
+  text-align: center;
+  padding: 30px;
+  color: #64748b;
+  font-size: 14px;
+}

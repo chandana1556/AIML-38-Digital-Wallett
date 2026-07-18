@@ -1,0 +1,30 @@
+.ai-analyzer-page {
+  max-width: 980px;
+  margin: 0 auto;
+  padding: 48px 28px;
+  color: #25263d;
+}
+
+.ai-analyzer-intro { margin-bottom: 28px; }
+.ai-eyebrow { margin: 0; color: #8074db; font-size: 11px; font-weight: 700; letter-spacing: .12em; }
+.ai-analyzer-intro h1 { margin: 8px 0; font-size: clamp(28px, 4vw, 38px); letter-spacing: -.04em; }
+.ai-analyzer-intro h1 span, .ai-sparkle { color: #7465e7; }
+.ai-analyzer-intro > p:last-child { max-width: 560px; margin: 0; color: #74768b; line-height: 1.6; }
+
+.ai-analyzer-grid { display: grid; grid-template-columns: minmax(0, 1fr) 330px; gap: 22px; align-items: stretch; }
+.ai-expense-form, .ai-insight-card { border-radius: 16px; padding: 28px; }
+.ai-expense-form { background: #fff; border: 1px solid #e9e9f2; box-shadow: 0 10px 28px rgba(40, 37, 89, .05); display: grid; gap: 17px; }
+.ai-expense-form h2, .ai-insight-card h2 { margin: 0; font-size: 20px; }
+.ai-expense-form > p { margin: -10px 0 4px; color: #85879a; font-size: 14px; }
+.ai-expense-form label { color: #4c4e63; display: grid; gap: 7px; font-size: 13px; font-weight: 700; }
+.ai-expense-form input, .ai-expense-form select { width: 100%; border: 1px solid #dbdce7; border-radius: 8px; outline: 0; padding: 12px; color: #31334a; background: #fff; font: inherit; }
+.ai-expense-form input:focus, .ai-expense-form select:focus { border-color: #7769e7; box-shadow: 0 0 0 3px rgba(119, 105, 231, .12); }
+.ai-expense-form button { border: 0; border-radius: 8px; padding: 13px 16px; background: #7161e8; color: #fff; font: 700 14px inherit; box-shadow: 0 6px 14px rgba(113, 97, 232, .26); }
+.ai-expense-form button:hover { background: #5e4fce; }
+
+.ai-insight-card { background: #f0edff; display: flex; flex-direction: column; }
+.ai-sparkle { font-size: 30px; margin-bottom: 18px; }.ai-insight-card h2 { margin: 8px 0; }
+.ai-insight-card > p:not(.ai-eyebrow) { color: #6b6d84; font-size: 14px; line-height: 1.65; }
+.ai-tip { margin-top: auto; border-radius: 10px; padding: 14px; background: #fff; }.ai-tip strong { color: #6e5fd9; font-size: 12px; }.ai-tip p { margin: 5px 0 0; color: #73758a; font-size: 12px; line-height: 1.5; }
+
+@media (max-width: 720px) { .ai-analyzer-page { padding: 32px 18px; }.ai-analyzer-grid { grid-template-columns: 1fr; }.ai-expense-form, .ai-insight-card { padding: 22px; } }

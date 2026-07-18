@@ -1,0 +1,66 @@
+.balance-card {
+    background: #2563eb;
+    color: white;
+    padding: clamp(15px, 4vw, 25px); 
+    border-radius: 18px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.12);
+    margin: 25px auto; 
+    max-width: 500px; 
+    box-sizing: border-box;
+}
+
+.balance-header h3 {
+    margin: 0;
+    font-size: clamp(16px, 3vw, 20px);
+    font-weight: 600;
+}
+
+.balance-amount {
+    font-size: clamp(28px, 6vw, 38px); 
+    font-weight: bold;
+    margin: 15px 0;
+}
+
+.balance-info {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.info-box {
+    background: rgba(255,255,255,0.15);
+    padding: 12px;
+    border-radius: 12px;
+    flex: 1;
+    min-width: 140px; 
+    box-sizing: border-box;
+}
+
+.info-box h4 {
+    margin: 0 0 6px 0;
+    font-size: 14px;
+}
+
+.info-box p {
+    margin: 0;
+    font-size: 16px;
+}
+
+.income {
+    color: #bbf7d0;
+    font-weight: bold;
+}
+
+.expense {
+    color: #fecaca;
+    font-weight: bold;
+}
+
+@media (max-width: 400px) {
+    .balance-info {
+        flex-direction: column;
+    }
+    .info-box {
+        width: 100%;
+    }
+}

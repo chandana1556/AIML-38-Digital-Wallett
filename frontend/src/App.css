@@ -1,0 +1,47 @@
+.wallet-layout {
+    display: flex;
+    min-height: 100vh;
+    background: #f8fafc;
+}
+
+
+/* Sidebar area */
+.wallet-layout .sidebar {
+    width: 260px;
+    height: 100vh;
+    position: fixed;
+    left: 0;
+    top: 0;
+}
+
+
+/* Right side content */
+.wallet-main {
+    margin-left: 260px;
+    width: calc(100% - 260px);
+    min-height: 100vh;
+}
+
+
+/* Topbar + pages */
+.page-container {
+    padding: 30px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+
+
+@media(max-width:900px) {
+
+    .wallet-main {
+        margin-left: 0;
+        width: 100%;
+    }
+
+
+    .page-container {
+        padding: 20px;
+    }
+
+}

@@ -1,0 +1,117 @@
+.send-container{
+    padding:40px;
+    background:#f7f9fc;
+    min-height:100vh;
+}
+
+
+.send-container h1{
+    color:#1e3a8a;
+}
+
+
+.send-card{
+
+    width:450px;
+    background:white;
+    padding:30px;
+    border-radius:15px;
+
+    box-shadow:0px 5px 20px rgba(0,0,0,0.1);
+
+}
+
+
+.send-card label{
+
+    display:block;
+    margin-top:15px;
+    font-weight:600;
+
+}
+
+
+.send-card input,
+.send-card textarea,
+.send-card select{
+
+    width:100%;
+    padding:12px;
+    margin-top:8px;
+
+    border:1px solid #ddd;
+    border-radius:8px;
+    font-size: 15px;
+    box-sizing: border-box;
+    outline: none;
+    transition: border-color 0.2s;
+
+}
+
+.send-card input:focus,
+.send-card textarea:focus,
+.send-card select:focus {
+    border-color: #2563eb;
+    box-shadow: 0 0 6px rgba(37, 99, 235, 0.2);
+}
+
+.send-card input:disabled,
+.send-card textarea:disabled,
+.send-card select:disabled {
+    background: #f1f5f9;
+    cursor: not-allowed;
+}
+
+.form-message {
+    padding: 12px 16px;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 500;
+    margin-top: 4px;
+}
+
+.error-message {
+    background: #fef2f2;
+    color: #dc2626;
+    border: 1px solid #fecaca;
+}
+
+.success-message {
+    background: #f0fdf4;
+    color: #16a34a;
+    border: 1px solid #bbf7d0;
+    word-break: break-word;
+}
+
+
+.send-card textarea{
+
+    height:80px;
+
+}
+
+
+.send-card button{
+
+    margin-top:25px;
+
+    width:100%;
+    padding:14px;
+
+    background:#1e3a8a;
+    color:white;
+
+    border:none;
+    border-radius:8px;
+
+    font-size:16px;
+    cursor:pointer;
+
+}
+
+
+.send-card button:hover{
+
+    background:#2563eb;
+
+}
